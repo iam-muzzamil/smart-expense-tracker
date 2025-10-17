@@ -1,0 +1,17 @@
+[
+    {
+        "category": "Food",
+        "amount": 250,
+        "description": "Dinner at cafe"
+    },
+    {
+        "category": "Travel",
+        "amount": 500,
+        "description": "Cab to office"
+    },
+    {
+        "category": "Bills",
+        "amount": 300.0,
+        "description": "Total Bills of Resturants"
+    }
+]
